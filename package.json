@@ -1,0 +1,39 @@
+{
+  "name": "@richdapice/termfx",
+  "version": "1.0.0",
+  "description": "A collection of tiny, dependency-free terminal eye-candy — 7 effects under one command.",
+  "type": "module",
+  "bin": {
+    "termfx": "bin/termfx.mjs"
+  },
+  "files": [
+    "bin/"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "author": "richdapice",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/richdapice/termfx.git"
+  },
+  "bugs": {
+    "url": "https://github.com/richdapice/termfx/issues"
+  },
+  "homepage": "https://github.com/richdapice/termfx#readme",
+  "keywords": [
+    "terminal",
+    "cli",
+    "animation",
+    "ansi",
+    "screensaver",
+    "ascii-art",
+    "matrix",
+    "fire",
+    "rain",
+    "snow",
+    "eye-candy",
+    "tui"
+  ]
+}
