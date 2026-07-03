@@ -8,8 +8,8 @@ import { spawn } from 'node:child_process';
 
 const VERSION = '1.0.0';
 
-// The seven effects. Names match the bin filenames exactly so resolution is
-// just `<name>.mjs`; the blurb is the one-liner shown by `list`/`--help`.
+// The effects. Names match the bin filenames exactly so resolution is just
+// `<name>.mjs`; the blurb is the one-liner shown by `list`/`--help`.
 const EFFECTS = [
   ['nightsky',  'twinkling stars + the odd meteor'],
   ['tvstatic',  'soft grayscale TV static with a roll bar'],
@@ -18,6 +18,9 @@ const EFFECTS = [
   ['fireplace', 'a warm Doom-fire flame'],
   ['rain',      'rain on a night window + lightning'],
   ['snow',      'gentle accumulating snowfall'],
+  ['aquarium',  'a calm side-view fish tank'],
+  ['flowfield', 'particles riding a morphing rainbow vector field'],
+  ['asteroids', 'drifting vector asteroids over a starfield'],
 ];
 const NAMES = EFFECTS.map(([n]) => n);
 

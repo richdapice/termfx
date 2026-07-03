@@ -25,7 +25,7 @@ Options:
   --cool <f>         decay strength; higher = shorter flames    (default: 3)
   --height <f>       fraction of the screen the fire occupies    (default: 1)
   --ascii            256-color density ramp instead of truecolor
-  --fps <n>          frames per second                           (default: 20)
+  --fps <n>          frames per second                           (default: 12)
   -h, --help         show this help
   -v, --version      show version
 
@@ -42,7 +42,7 @@ if (has('-v', '--version')) {
 const COOL = Math.max(0, parseFloat(opt(['--cool'], '3')) || 0);
 const HEIGHT = Math.min(1, Math.max(0.1, parseFloat(opt(['--height'], '1')) || 1));
 const ASCII = has('--ascii');
-const FPS = Math.min(60, Math.max(1, parseInt(opt(['--fps'], '20'), 10) || 20));
+const FPS = Math.min(60, Math.max(1, parseInt(opt(['--fps'], '12'), 10) || 12));
 const TICK_MS = Math.round(1000 / FPS);
 
 // Truecolor packs two vertical heat samples per character row with the upper

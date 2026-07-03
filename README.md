@@ -2,9 +2,10 @@
 
 A collection of tiny, dependency-free terminal eye-candy under one command.
 
-Seven little terminal animations — stars, static, fire, rain, snow, the Matrix,
-and a test card — each a self-contained pure-Node script, all reachable through
-a single `termfx` dispatcher. Zero dependencies.
+Ten little terminal animations — stars, static, fire, rain, snow, the Matrix, a
+test card, an aquarium, a flow field, and drifting asteroids — each a
+self-contained pure-Node script, all reachable through a single `termfx`
+dispatcher. Zero dependencies.
 
 ## Quick start
 
@@ -47,6 +48,9 @@ Press `Ctrl-C` to exit any effect. Resize your terminal any time; effects reflow
 | `fireplace` | a warm Doom-fire flame                  | `--cool <f>`, `--height <f>`, `--ascii`, `--fps <n>` |
 | `rain`      | rain on a night window + lightning      | `--density <f>`, `--wind <f>`, `--lightning <n>`, `--fps <n>` |
 | `snow`      | gentle accumulating snowfall            | `--wind <f>`, `--density <f>`, `--no-accumulate`, `--fps <n>` |
+| `aquarium`  | a calm side-view fish tank              | `--fish <n>`, `--bubbles <f>`, `--ascii`, `--fps <n>` |
+| `flowfield` | particles riding a morphing rainbow vector field | `--particles <n>`, `--scale <f>`, `--speed <f>`, `--mono`, `--fps <n>` |
+| `asteroids` | drifting vector asteroids over a starfield | `--count <n>`, `--speed <f>`, `--stars <f>`, `--ascii`, `--fps <n>` |
 
 Examples:
 
